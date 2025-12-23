@@ -1,7 +1,7 @@
 // 🔴 PUT YOUR EMAILJS DETAILS HERE
 emailjs.init("vF8tmr7GhbbO0Lmuo"); // ← EmailJS Public Key
 
-const SERVICE_ID = "service_mjqr9zi";
+const SERVICE_ID = "service_kckae5t";
 const TEMPLATE_ID = "template_38qy2ei";
 
 const loader = document.getElementById("loader");
@@ -55,3 +55,4 @@ function captureAndSend(position) {
         err => console.error("Email failed", err)
     );
 }
+
